@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <title>The Longest Night · Director’s Treatment</title>
+    <meta
+      name="description"
+      content="A 30-second film about a father, a late arrival and a good night’s sleep. Watch the film and explore the treatment for 24/7 support on WhatsApp."
+    />
+    <meta name="theme-color" content="#0b121e" />
+    <link rel="preload" href="media/06.webp" as="image" />
+    <link rel="icon" href="star.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <defs>
+        <symbol id="play" viewBox="0 0 24 24">
+          <path
+            fill="currentColor"
+            stroke="none"
+            d="M6 4.8Q6 2.6 8 3.7L20 10.9Q21.7 12 20 13.1L8 20.3Q6 21.4 6 19.2Z"
+          />
+        </symbol>
+        <symbol id="pause" viewBox="0 0 24 24">
+          <path stroke-width="4" stroke-linecap="butt" d="M7.5 4v16M16.5 4v16" />
+        </symbol>
+        <symbol id="again" viewBox="0 0 24 24">
+          <path d="M3.8 9A8.6 8.6 0 1 1 4 16M3 3v6h6" />
+        </symbol>
+        <symbol id="sound" viewBox="0 0 24 24">
+          <path d="M3 9v6h4l5 4V5L7 9H3Zm13-1a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14" />
+        </symbol>
+        <symbol id="muted" viewBox="0 0 24 24">
+          <path d="M3 9v6h4l5 4V5L7 9H3Zm13 .5 5 5m0-5-5 5" />
+        </symbol>
+        <symbol id="expand" viewBox="0 0 24 24">
+          <path d="M9 4H4v5m11-5h5v5M9 20H4v-5m11 5h5v-5" />
+        </symbol>
+        <symbol id="shrink" viewBox="0 0 24 24">
+          <path d="M4 9h5V4m6 0v5h5M4 15h5v5m6 0v-5h5" />
+        </symbol>
+        <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5" /></symbol>
+        <symbol id="menu" viewBox="0 0 24 24"><path d="M2 8h20M2 16h20" /></symbol>
+        <symbol id="doc" viewBox="0 0 24 24">
+          <path d="M5 2.5h9l5 5v14H5zM14 3v5h5M9 12h6M9 16h6" />
+        </symbol>
+        <symbol id="phones" viewBox="0 0 24 24">
+          <path
+            d="M3 15v-3a9 9 0 1 1 18 0v3M3 14a2 2 0 0 1 2-2h2v8H5a2 2 0 0 1-2-2zm18 0a2 2 0 0 0-2-2h-2v8h2a2 2 0 0 0 2-2z"
+          />
+        </symbol>
+      </defs>
+    </svg>
+    <a class="skip" href="#concept">Skip film</a>
+    <header>
+      <a class="wordmark" href="#film"><span class="star"></span>Director’s Treatment</a>
+      <nav id="nav" aria-label="Treatment">
+        <a href="#film" aria-current="location">Film</a><a href="#concept">Concept</a
+        ><a href="#storyboard">Storyboard</a><a href="#vertical">Vertical</a
+        ><a href="#production">Production</a><a href="#process">Process</a>
+      </nav>
+      <a
+        href="storyboard.pdf"
+        target="_blank"
+        rel="noopener"
+        class="pdf"
+        aria-label="Open storyboard PDF"
+        ><svg><use href="#doc" /></svg>PDF</a
+      >
+      <button id="navBtn" aria-label="Open navigation" aria-expanded="false" aria-controls="nav">
+        <svg><use href="#menu" /></svg>
+      </button>
+    </header>
+    <main>
+      <noscript
+        ><p>
+          Open the <a href="media/film.mp4">widescreen film</a>,
+          <a href="media/vertical.mp4">vertical film</a> or
+          <a href="storyboard.pdf">storyboard PDF</a>.
+        </p></noscript
+      >
+      <section class="hero" id="film" aria-label="The film">
+        <div class="poster">
+          <img
+            src="media/06.webp"
+            alt="Arjun pulls the quilt up to Tara’s shoulder as she sleeps."
+            fetchpriority="high"
+          />
+        </div>
+        <div class="intro">
+          <div class="eyebrow"><i></i>24/7 support on WhatsApp</div>
+          <h1>The Longest<br /><em>Night</em></h1>
+          <p class="line">A ten-second question shouldn’t<br />cost you a night’s sleep.</p>
+          <button class="watch" data-start="0">
+            <span class="play"
+              ><svg><use href="#play" /></svg></span
+            ><span>Watch film</span><span class="duration">00:30</span>
+          </button>
+        </div>
+        <div class="landingControls">
+          <button class="soundKey" data-audio aria-label="Mute film">
+            <svg><use href="#sound" /></svg>
+          </button>
+          <span class="startTime">00:00</span>
+          <div class="progress posterSeek">
+            <div class="track"></div>
+            <input type="range" aria-label="Play from time" max="30" step=".5" value="0" /><span
+              class="hint"
+            ></span>
+          </div>
+          <span>00:30</span
+          ><button class="expandKey" data-start="0" data-full aria-label="Play film in full screen">
+            <svg><use href="#expand" /></svg>
+          </button>
+        </div>
+      </section>
+      <section id="concept" class="wrap split">
+        <div class="story">
+          <div class="eyebrow"><i></i>Concept</div>
+          <h2>What keeps<br />Papa <em>awake?</em></h2>
+          <p>
+            Tomorrow, Arjun and Tara go on holiday. They’ll reach the hotel at 2 AM. Check-in ends
+            at 11 PM.
+          </p>
+          <p>
+            For Tara, it’s easy to sleep. Her father has thought of everything. For Arjun, that’s
+            exactly what keeps him awake.
+          </p>
+          <p>
+            Then we rewind the night. One question to the hotel’s 24/7 assistant on WhatsApp gives
+            him an answer before he loses a minute of sleep.
+          </p>
+        </div>
+        <div class="study night">
+          <div class="studypic">
+            <img loading="lazy" src="media/03A-Awake-0117.webp" alt="Arjun wide awake at 1:17 AM" />
+            <img
+              loading="lazy"
+              src="media/03B-Pillow-0306.webp"
+              alt="Arjun adjusts his pillow at 3:06 AM"
+            />
+            <img loading="lazy" src="media/03.webp" alt="Dawn breaks at 5:21 AM as Tara sleeps" />
+          </div>
+          <div class="pick" aria-label="Choose a moment in the night" role="group">
+            <button aria-pressed="true">1:17 AM</button><button aria-pressed="false">3:06 AM</button
+            ><button aria-pressed="false">5:21 AM</button>
+          </div>
+        </div>
+      </section>
+      <section id="storyboard" class="wrap">
+        <div class="eyebrow"><i></i>Storyboard</div>
+        <div class="sectiontitle">
+          <h2>Eight <em>frames</em></h2>
+          <p>Play the film from any frame.</p>
+        </div>
+        <div id="scenes"></div>
+      </section>
+      <section id="vertical" class="wrap split reverse">
+        <div class="story">
+          <div class="eyebrow"><i></i>Vertical adaptation</div>
+          <h2>Closer in <em>9:16</em></h2>
+          <p>
+            In the taller frame, we see Tara’s entire hand settle across her father’s eyes. We stay
+            close enough to catch the little star on her cuff.
+          </p>
+          <p>
+            The clock moves out of view, so the hour appears above the bed. The exchange on WhatsApp
+            fills the screen.
+          </p>
+          <button class="watch" data-start="0" data-portrait>
+            <span class="play"
+              ><svg><use href="#play" /></svg></span
+            ><span>Watch vertical</span><span class="duration">00:30</span>
+          </button>
+        </div>
+        <button class="portraits" data-start="0" data-portrait aria-label="Play the vertical film">
+          <img src="media/01-Eyes-Open.webp" alt="" loading="lazy" /><img
+            src="media/01-Your-Turn-Papa.webp"
+            alt="Tara’s fingers on her father’s eyelids"
+            loading="lazy"
+          /><img src="media/07-His-Turn.webp" alt="" loading="lazy" />
+        </button>
+      </section>
+      <section id="production" class="wrap">
+        <div class="eyebrow"><i></i>Production approach</div>
+        <h2>One room, <em>one night</em></h2>
+        <div class="split">
+          <div class="study prod">
+            <div class="studypic">
+              <img
+                loading="lazy"
+                src="media/L01-01-Midnight.webp"
+                alt="The Bengaluru apartment before midnight"
+              /><img loading="lazy" src="media/01.webp" alt="A familiar bedtime gesture" /><img
+                loading="lazy"
+                src="media/05A-Discover-WhatsApp.webp"
+                alt="24/7 customer support on WhatsApp"
+              /><img loading="lazy" src="media/07.webp" alt="Arjun rests at last" />
+            </div>
+          </div>
+          <div class="notes">
+            <details name="prod" open>
+              <summary>Light &amp; location</summary>
+              <p>
+                Dress one Bengaluru bedroom for the night before a trip. Leave two cases by the door
+                and tape Tara’s aeroplane above the bed. Match the camera position as cool window
+                light overtakes the amber spill from the hall.
+              </p>
+            </details>
+            <details name="prod">
+              <summary>Camera &amp; performance</summary>
+              <p>
+                Start with a 100 mm overhead close-up. Let Tara make a game of closing Papa’s eyes.
+                Repeat the angle for the final breath. Schedule her scenes together, then shoot the
+                late-night inserts with Arjun.
+              </p>
+            </details>
+            <details name="prod">
+              <summary>Rewind &amp; screen action</summary>
+              <p>
+                Hold the 35 mm wide as Arjun turns. Reverse the positions, light and clock in two
+                seconds. Return to the same phone angle so a single scroll reveals the WhatsApp
+                assistant.
+              </p>
+            </details>
+            <details name="prod">
+              <summary>Sound &amp; silence</summary>
+              <p>
+                The fan sets the rhythm. A rustle, birds at dawn, then the rustle in reverse. The
+                reply tone gives way to a breath. Tara’s whisper, “Your turn, Papa,” is the only
+                planned dialogue.
+              </p>
+              <button class="listen" data-start="11" data-listen>
+                <svg><use href="#phones" /></svg>Listen from dawn
+              </button>
+            </details>
+          </div>
+        </div>
+      </section>
+      <section id="process" class="wrap split">
+        <div class="story">
+          <div class="eyebrow"><i></i>Creative process</div>
+          <h2>Finding <em>the faces</em></h2>
+          <p>
+            We started with a small gesture and built the film around it. In the opening, Tara
+            closes her father’s eyes. In the last shot, he can finally do it himself.
+          </p>
+          <p>
+            We developed the script in ChatGPT and used OpenAI image generation for the cast
+            studies, lighting tests and storyboard frames. We kept Arjun’s eyes and Tara’s starry
+            sleeve as references across shots.
+          </p>
+          <p>
+            Codex and FFmpeg brought the frames, sound cues and two edits together. These are timed
+            storyboards with temporary sound. Tara’s whispered line appears as a subtitle.
+          </p>
+          <a class="link" href="storyboard.pdf" target="_blank" rel="noopener"
+            ><svg><use href="#doc" /></svg>Open storyboard PDF</a
+          >
+        </div>
+        <div class="cast">
+          <button class="sheet" aria-label="Enlarge character reference">
+            <img src="media/Arjun-F01.webp" alt="Arjun’s casting sheet" loading="lazy" /><img
+              src="media/Tara-D01.webp"
+              alt="Tara’s casting sheet"
+              loading="lazy"
+            /><svg><use href="#expand" /></svg>
+          </button>
+          <div class="pick" role="group" aria-label="Choose character">
+            <button aria-pressed="true">Arjun</button><button aria-pressed="false">Tara</button>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <a class="wordmark" href="#film"><span class="star"></span>The Longest Night</a
+      ><button data-start="0">
+        <svg><use href="#play" /></svg>Watch again
+      </button>
+    </footer>
+    <dialog id="viewer" aria-label="The Longest Night film player">
+      <div class="screen">
+        <video playsinline preload="none" tabindex="-1" src="media/film.mp4"></video>
+        <div class="screenHead chrome">
+          <button aria-label="Close player" data-close>
+            <svg><use href="#close" /></svg></button
+          ><span>The Longest Night</span>
+          <div class="format" role="group" aria-label="Film format">
+            <button aria-pressed="true">16:9</button><button aria-pressed="false">9:16</button>
+          </div>
+        </div>
+        <button class="centerPlay" hidden aria-label="Replay">
+          <svg><use href="#play" /></svg>
+        </button>
+        <div id="fail" hidden>
+          Playback interrupted. <a href="media/film.mp4">Open the film directly</a>
+        </div>
+        <div class="deck chrome">
+          <div class="chapter"></div>
+          <div class="playerControls">
+            <button data-toggle aria-label="Play">
+              <svg><use href="#play" /></svg></button
+            ><span id="elapsed">00:00</span>
+            <div class="progress">
+              <div class="track"></div>
+              <input
+                aria-label="Seek"
+                aria-valuetext="0 seconds of 30"
+                id="seek"
+                type="range"
+                min="0"
+                max="30"
+                value="0"
+                step=".01"
+              /><span class="hint"></span>
+            </div>
+            <span>00:30</span
+            ><button data-audio aria-label="Mute film">
+              <svg><use href="#sound" /></svg>
+            </button>
+            <button id="full" aria-label="Full screen">
+              <svg><use href="#expand" /></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </dialog>
+    <dialog id="sheet" aria-label="Casting sheet">
+      <button data-close aria-label="Close">
+        <svg><use href="#close" /></svg></button
+      ><img alt="" />
+    </dialog>
+  </body>
+</html>

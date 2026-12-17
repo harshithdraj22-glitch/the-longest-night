@@ -1,0 +1,17 @@
+# Local editor and operating system files
+.DS_Store
+._*
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Local configuration and temporary output
+.env
+.env.*
+*.pem
+*.key
+*.log
+*.zip
+node_modules/
+work/
